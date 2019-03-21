@@ -1,4 +1,20 @@
 Onboarding
+
+
+☐ Boxes and Lines
+
+☐ Joined CF slack & the persi channel
+
+☐ Added to Lastpass w/ access to Shared-Persi folder
+
+☐ Added to standup and retro meeting invites
+
+☐ CI overview
+
+☐ Paired at least once with everybody
+
+☐ Send a email to cf+ask@pivotal.io to ask for permissions using templates below:
+
 ```
 Hi Ask!
 
@@ -20,18 +36,18 @@ Mailing lists: cf-diego-persistence@pivotal.io
 LastPass groups: Persi
 
 
-Pivotal Tracker projects: CF Persistence
+Pivotal Tracker projects:  Persistence
 
 
 Github Teams in each org
 
-cloudfoundry: CF Diego Persistence
+cloudfoundry:   Persistence
 
-cloudfoundry-incubator: CF Diego Persistence
+cloudfoundry-incubator:   Persistence
 
-pivotal-cf: CF Diego Persistance
+pivotal-cf:   Persistance
 
-pivotal-cf-experimental: CF Diego Persistance
+pivotal-cf-experimental:   Persistance
 
 
 (Include any other required orgs/teams)
@@ -44,7 +60,7 @@ OSS:  persi, persi_private
 Pivotal: cf-persistence
 
 
-Team IaaS accounts
+Team  accounts
 
 GCP: CFF-Diego-Persistence
 
